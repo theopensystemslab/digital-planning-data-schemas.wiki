@@ -1,6 +1,8 @@
 # Schemas
 
-Multiple data schemas related to the life cycle of a planning application are defined within this repository. Here's an overview of them.
+Multiple data schemas related to the life cycle of a planning application are defined within this repository. 
+
+Here's an overview of them.
 
 ## Pre-application
 
