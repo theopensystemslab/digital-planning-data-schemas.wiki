@@ -6,7 +6,7 @@ It sets both the shape and rules for what constitutes a correct payload.
 
 *technically built on [JSON Schema](https://json-schema.org/)
 
-# What you'll find in this WIKI
+# What you'll find in this wiki
 
 Resources and documentation about what data these schemas include, how those data compare to statutory planning aplication forms and other industry standards, how to contribute and report issues, and more.
 
@@ -21,4 +21,4 @@ Resources and documentation about what data these schemas include, how those dat
 
 ***
 
-This WIKI, like the data schemas themselves, are a work-in-progress - contributions welcome! Please open a [GitHub Issue](https://github.com/theopensystemslab/digital-planning-data-schemas/issues) to suggest a change or report a bug.
+This wiki, like the data schemas themselves, are a work-in-progress - contributions welcome! Please open a [GitHub Issue](https://github.com/theopensystemslab/digital-planning-data-schemas/issues) to suggest a change or report a bug.
