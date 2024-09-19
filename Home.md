@@ -12,7 +12,7 @@ Resources and documentation about what data these schemas include, how those dat
 
 ## For planners
 - [Proposal for a digital planning data schema](https://opensystemslab.notion.site/Proposal-for-a-Digital-Planning-Data-schema-4cc8dc9979654e459a22b0d49784c9a8)
-- [Open Digital Planning](https://opendigitalplanning.org/) - Community of LPAs and digital products actively co-designing and exchanging these data schemas
+- [Open Digital Planning](https://opendigitalplanning.org/) - LPAs and digital products actively co-designing and exchanging these data schemas
 
 ## For developers
 - [README](https://github.com/theopensystemslab/digital-planning-data-schemas/blob/main/README.md)
