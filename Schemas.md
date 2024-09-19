@@ -12,7 +12,7 @@ Coming soon
 
 An `application` describes a planning application at the point of submission from an applicant to a Local Authority.
 
-Its general shape is: 
+Its high-level shape is: 
 - `applicationType`- One of these statutory application types (`#TODO link list`)
 - `data` - Structured information parsed from the responses
   - `application` - Applicable fees, declarations, associated pre-applications or applications
