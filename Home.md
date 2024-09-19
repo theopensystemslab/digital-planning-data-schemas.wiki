@@ -6,16 +6,16 @@ It sets both the shape and rules for what constitutes a correct payload.
 
 *technically built on [JSON Schema](https://json-schema.org/)
 
-## What you'll find in this WIKI
+# What you'll find in this WIKI
 
 Resources and documentation about what data these schemas include, how those data compare to statutory planning aplication forms and other industry standards, how to contribute and report issues, and more.
 
-### For developers
+## For developers
 - [README](https://github.com/theopensystemslab/digital-planning-data-schemas/blob/main/README.md)
 - [CHANGELOG](https://github.com/theopensystemslab/digital-planning-data-schemas/blob/main/CHANGELOG.md)
 - [Published schemas](https://github.com/theopensystemslab/digital-planning-data-schemas/tree/dist)
 
-### For planners
+## For planners
 - [Proposal for a digital planning data schema](https://opensystemslab.notion.site/Proposal-for-a-Digital-Planning-Data-schema-4cc8dc9979654e459a22b0d49784c9a8)
 - [Open Digital Planning](https://opendigitalplanning.org/)
 
